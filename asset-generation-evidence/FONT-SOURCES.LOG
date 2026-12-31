@@ -1,0 +1,4 @@
+font NotoSansSC[wght].ttf: NotoSansSC-Thin_SemiBold, size=24.5, weight=600.0
+font BarlowCondensed-Bold.ttf: BarlowCondensed-Bold, size=28.5, weight=static
+font Inter_24pt-SemiBold.ttf: Inter24pt-SemiBold, size=24.5, weight=static
+font Manrope-Medium.ttf: Manrope-Medium, size=26.0, weight=static

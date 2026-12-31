@@ -1,0 +1,715 @@
+{
+  "oldPackSha256": "bd14acf9eec5be24b6e6ba1f49c0d7b253ea66fe0b229aa640fe01d9875343a8",
+  "newPackSha256": "6915389553a9f7ce393bad3433d4115e95d01725ca6fc022144b500432bc17a7",
+  "bytes": 110608,
+  "records": [
+    {
+      "name": "Classic Chrome",
+      "cat": 0,
+      "record": 276,
+      "desc": [
+        "低饱和，冷色暗部",
+        "Muted colors, cool shadows"
+      ],
+      "oldSlot": 0,
+      "newSlot": 0,
+      "sourceName": "X-T3 Cl. Chrome",
+      "recordSha256": "99a73a095172c44ea76f8f2ac5532fa8b67a25b0febe1c84fdbc5a568b05f0b1"
+    },
+    {
+      "name": "Classic Neg",
+      "cat": 0,
+      "record": 313,
+      "desc": [
+        "红绿对比，复古影调",
+        "Vintage tones, red-green contrast"
+      ],
+      "oldSlot": 1,
+      "newSlot": 1,
+      "sourceName": "Classic Neg",
+      "recordSha256": "d82d1db2f326768ca7c62601907b2037bbf5802a057ed624a8be95aa20298a00"
+    },
+    {
+      "name": "Eterna",
+      "cat": 0,
+      "record": 318,
+      "desc": [
+        "低饱和，柔和反差",
+        "Muted colors, soft contrast"
+      ],
+      "oldSlot": 2,
+      "newSlot": 2,
+      "sourceName": "Eterna",
+      "recordSha256": "8eb6fee138b27a049951b51540346e75fea3f3514b660ae736ee5063dbb95301"
+    },
+    {
+      "name": "Velvia",
+      "cat": 0,
+      "record": 285,
+      "desc": [
+        "浓艳色彩，深色暗部",
+        "Rich colors, deep shadows"
+      ],
+      "oldSlot": 3,
+      "newSlot": 3,
+      "sourceName": "X-T3 Velvia",
+      "recordSha256": "6b2794b687faabf8e54fd57dcad6251feda19605f1d36e60d4c721d798a2eed2"
+    },
+    {
+      "name": "Provia",
+      "cat": 0,
+      "record": 283,
+      "desc": [
+        "自然色彩，平衡影调",
+        "Natural color, balanced tone"
+      ],
+      "oldSlot": 4,
+      "newSlot": 4,
+      "sourceName": "X-T3 Provia",
+      "recordSha256": "73971d10a8936d487b855516a4e09a194995ad9230695935001ac1f0ce54c678"
+    },
+    {
+      "name": "ProNeg Hi",
+      "cat": 0,
+      "record": 281,
+      "desc": [
+        "自然肤色，鲜明反差",
+        "Natural skin tones, crisp contrast"
+      ],
+      "oldSlot": 6,
+      "newSlot": 5,
+      "sourceName": "X-T3 ProNeg Hi",
+      "recordSha256": "5499ab88151ab1c16d83bb4520e50347aa1cfc3ec288745bdfb96e9bb05a5f37"
+    },
+    {
+      "name": "ProNeg Std",
+      "cat": 0,
+      "record": 282,
+      "desc": [
+        "柔和肤色，低反差",
+        "Soft skin tones, low contrast"
+      ],
+      "oldSlot": 7,
+      "newSlot": 6,
+      "sourceName": "X-T3 ProNeg Std",
+      "recordSha256": "cdd4fbedd2584f096e1c01fc81bc924f680aa8c236ba25f3e1b82a460f687698"
+    },
+    {
+      "name": "Fuji Pro 400H",
+      "cat": 0,
+      "record": 32,
+      "desc": [
+        "暖调肤色，柔和高光",
+        "Warm skin tones, soft highlights"
+      ],
+      "oldSlot": 8,
+      "newSlot": 7,
+      "sourceName": "Fuji 400H",
+      "recordSha256": "f3ef9841ddd45fd39d4379e8b1780fe29c32a0aadee798fb3a6ff1d3b3ae1536"
+    },
+    {
+      "name": "Kodak Portra 400",
+      "cat": 1,
+      "record": 48,
+      "desc": [
+        "自然肤色，丰富中调",
+        "Natural skin tones, rich midtones"
+      ],
+      "oldSlot": 10,
+      "newSlot": 8,
+      "sourceName": "Kodak Portra 400",
+      "recordSha256": "6cd23361655e07eed65b84cc3741fc99e6dcf9475a87e834e39909eb68af3e2c"
+    },
+    {
+      "name": "Kodak Portra 160",
+      "cat": 1,
+      "record": 44,
+      "desc": [
+        "柔和肤色，适中饱和",
+        "Soft skin tones, moderate color"
+      ],
+      "oldSlot": 11,
+      "newSlot": 9,
+      "sourceName": "Kodak Portra 160",
+      "recordSha256": "c2df2e5a49c0abcfc745105d66ca843c48eea2df5d30b58c68d65b1acdf3d02c"
+    },
+    {
+      "name": "Kodak Portra 800",
+      "cat": 1,
+      "record": 52,
+      "desc": [
+        "暖调肤色，低光风格",
+        "Warm skin tones, low-light look"
+      ],
+      "oldSlot": 12,
+      "newSlot": 10,
+      "sourceName": "Kodak Portra 800",
+      "recordSha256": "e9bb7e6d4f23b93b52e73c7696a5b8a27ac13956108f87536f1c1b621324d319"
+    },
+    {
+      "name": "Kodak Gold 200",
+      "cat": 1,
+      "record": 311,
+      "desc": [
+        "金色暖调，鲜艳色彩",
+        "Golden warmth, vivid colors"
+      ],
+      "oldSlot": 13,
+      "newSlot": 11,
+      "sourceName": "Gold 200",
+      "recordSha256": "6485b4fd482d384a97dfa00870854d213255e020217b5ed3a8111b0527b5faee"
+    },
+    {
+      "name": "Kodak Ektar 100",
+      "cat": 1,
+      "record": 21,
+      "desc": [
+        "鲜艳红色，沉稳影调",
+        "Vivid reds, restrained tone"
+      ],
+      "oldSlot": 15,
+      "newSlot": 12,
+      "sourceName": "Kodak Ektar 100",
+      "recordSha256": "f4b3fc364ad0b887594235d56a4e17a9fd608eba62f52114bd1a4ded1f5c9b95"
+    },
+    {
+      "name": "Fuji Superia 200",
+      "cat": 1,
+      "record": 17,
+      "desc": [
+        "鲜明红绿，日光色彩",
+        "Bright reds and greens, daylight look"
+      ],
+      "oldSlot": 16,
+      "newSlot": 13,
+      "sourceName": "Fuji Superia 200",
+      "recordSha256": "f8254820493b81160413862e0742e40c9bf7f11a01812dcfb65d39d4a9c0fb0e"
+    },
+    {
+      "name": "Fuji Superia 400",
+      "cat": 1,
+      "record": 79,
+      "desc": [
+        "鲜艳色彩，明快中调",
+        "Vivid colors, lively midtones"
+      ],
+      "oldSlot": 17,
+      "newSlot": 14,
+      "sourceName": "Fuji Superia 400",
+      "recordSha256": "49a8753b3144d99b428dddc315171ce55060abc8ab11c5807dee8a53e7be0538"
+    },
+    {
+      "name": "Superia 800",
+      "cat": 1,
+      "record": 20,
+      "desc": [
+        "低光风格，红绿对比",
+        "Low-light look, red-green contrast"
+      ],
+      "oldSlot": 18,
+      "newSlot": 15,
+      "sourceName": "Superia X-TRA 800",
+      "recordSha256": "eba96d10e0fe5164301ffa29e5e5fcce7cde2ad834c283a6f7790c5cb573c9f8"
+    },
+    {
+      "name": "Agfa Vista 200",
+      "cat": 1,
+      "record": 16,
+      "desc": [
+        "鲜艳红蓝，深色暗部",
+        "Vivid reds and blues, deep shadows"
+      ],
+      "oldSlot": 19,
+      "newSlot": 16,
+      "sourceName": "Agfa Vista 200",
+      "recordSha256": "ffefc240f30949bedc397036714be9a9ea22bd0543b6e89e2ac9ea0fcc80bd7d"
+    },
+    {
+      "name": "Agfa Ultra 100",
+      "cat": 1,
+      "record": 15,
+      "desc": [
+        "浓艳红绿，深色中调",
+        "Intense reds and greens, dark midtones"
+      ],
+      "oldSlot": 20,
+      "newSlot": 17,
+      "sourceName": "Agfa Ultra 100",
+      "recordSha256": "e54ccceb3d4473a05628a7dff5de5c0c349ffa496f7332bd188fbfbeb925ac0d"
+    },
+    {
+      "name": "Lomo Redscale",
+      "cat": 1,
+      "record": 27,
+      "desc": [
+        "红橙暖调，低饱和蓝色",
+        "Red-orange warmth, muted blues"
+      ],
+      "oldSlot": 21,
+      "newSlot": 18,
+      "sourceName": "Lomo Redscale 100",
+      "recordSha256": "0761cb4434a1248551bd8f86bbb19e65815293ff1948c6f491dc5ee7f2b6bcf1"
+    },
+    {
+      "name": "Fuji 160C",
+      "cat": 1,
+      "record": 28,
+      "desc": [
+        "暖调肤色，鲜明色彩",
+        "Warm skin tones, vivid colors"
+      ],
+      "oldSlot": -1,
+      "newSlot": 19,
+      "sourceName": "Fuji 160C",
+      "recordSha256": "7822ad2edbc6b759f9bf13ff313504c43754bed6826bb4e4d2eeea3c31c5315e"
+    },
+    {
+      "name": "CineStill 800T",
+      "cat": 2,
+      "record": 314,
+      "desc": [
+        "青橙对比，夜景电影",
+        "Teal-orange contrast, night cinema"
+      ],
+      "oldSlot": 22,
+      "newSlot": 20,
+      "sourceName": "CineStill 800T",
+      "recordSha256": "f59aa01cb9b4b93d2132ba490a2b18a171e773e89903a863291040fbdbe6749e"
+    },
+    {
+      "name": "CineStill 50D",
+      "cat": 2,
+      "record": 315,
+      "desc": [
+        "日光电影，自然肤色",
+        "Daylight cinema, natural skin tones"
+      ],
+      "oldSlot": 23,
+      "newSlot": 21,
+      "sourceName": "CineStill 50D",
+      "recordSha256": "a4e10a52c526200551fc6ee90ff232ff35a59611d168cea852ac9aac906259cc"
+    },
+    {
+      "name": "Vision3 250D",
+      "cat": 2,
+      "record": 316,
+      "desc": [
+        "日光电影，柔和影调",
+        "Daylight cinema, soft tone"
+      ],
+      "oldSlot": 24,
+      "newSlot": 22,
+      "sourceName": "Vision3 250D",
+      "recordSha256": "eb1727d553858ce1321ae616ca7c220110d4050e6aeeceeca357401808737df7"
+    },
+    {
+      "name": "Vision3 500T",
+      "cat": 2,
+      "record": 317,
+      "desc": [
+        "冷色平衡，柔和暗部",
+        "Cool balance, soft shadows"
+      ],
+      "oldSlot": 25,
+      "newSlot": 23,
+      "sourceName": "Vision3 500T",
+      "recordSha256": "b6dbd58b8a3392a6d60fb98465bb4f239c9ced15b1b6e6135949d87beb092f43"
+    },
+    {
+      "name": "Kodak 2393",
+      "cat": 2,
+      "record": 146,
+      "desc": [
+        "浓黑暗部，强反差",
+        "Deep blacks, high contrast"
+      ],
+      "oldSlot": 27,
+      "newSlot": 24,
+      "sourceName": "Kodak 2393 CL-clip",
+      "recordSha256": "7f7bca889db1e7157a677bf56292c797a4a9c56b4df6061fac801a6a7e9ef8a7"
+    },
+    {
+      "name": "Teal & Orange",
+      "cat": 2,
+      "record": 3,
+      "desc": [
+        "青色暗部，暖橙高光",
+        "Teal shadows, warm orange highlights"
+      ],
+      "oldSlot": 29,
+      "newSlot": 25,
+      "sourceName": "Teal & Orange",
+      "recordSha256": "7fc03456a47ff5f771c486f73d72384b59e9b08ebdde92561599de1da24d2a68"
+    },
+    {
+      "name": "Fuji Velvia 50",
+      "cat": 3,
+      "record": 122,
+      "desc": [
+        "高饱和，浓艳风景",
+        "Rich saturation, vivid landscapes"
+      ],
+      "oldSlot": 30,
+      "newSlot": 26,
+      "sourceName": "Fuji Velvia 50",
+      "recordSha256": "8a95e673eee6ab3ab44a76256e6e4f59d754dee4f927a4f650e72c25f2ebc1ac"
+    },
+    {
+      "name": "Fuji Provia 100F",
+      "cat": 3,
+      "record": 116,
+      "desc": [
+        "鲜明红蓝，平衡影调",
+        "Crisp reds and blues, balanced tone"
+      ],
+      "oldSlot": 31,
+      "newSlot": 27,
+      "sourceName": "Fuji Provia 100F",
+      "recordSha256": "2b1e804b41af0b0372f5e404fce331f28e7f1039a185b2c13690138a21327458"
+    },
+    {
+      "name": "Fuji Astia 100F",
+      "cat": 3,
+      "record": 113,
+      "desc": [
+        "柔和肤色，鲜明红色",
+        "Soft skin tones, distinct reds"
+      ],
+      "oldSlot": 32,
+      "newSlot": 28,
+      "sourceName": "Fuji Astia 100F",
+      "recordSha256": "f2c5b3b66092a25d187c886c65d8def7df69d55a3403ea9dd25ead8d286c9ae8"
+    },
+    {
+      "name": "Kodachrome 64",
+      "cat": 3,
+      "record": 131,
+      "desc": [
+        "复古色彩，丰富红色",
+        "Vintage color, rich reds"
+      ],
+      "oldSlot": 33,
+      "newSlot": 29,
+      "sourceName": "Kodak Kodachrome 64",
+      "recordSha256": "8b9494e25a25cf311cb05cfb47c3ab1fdb81956b1bc51e3d367a59953025b4bd"
+    },
+    {
+      "name": "Kodak E100GX",
+      "cat": 3,
+      "record": 123,
+      "desc": [
+        "暖色平衡，柔和反差",
+        "Warm balance, soft contrast"
+      ],
+      "oldSlot": 35,
+      "newSlot": 30,
+      "sourceName": "Kodak E100GX",
+      "recordSha256": "0990e3dde6947d8228bc6fb310a699c71816022398b4e92f867d1d4ad7d5f950"
+    },
+    {
+      "name": "Kodak E100VS",
+      "cat": 3,
+      "record": 124,
+      "desc": [
+        "鲜艳红蓝，强饱和",
+        "Vivid reds and blues, high saturation"
+      ],
+      "oldSlot": 36,
+      "newSlot": 31,
+      "sourceName": "Kodak E100VS",
+      "recordSha256": "485a0e9116c2aa589ec466e6a86dcee03b5556a704696430554ea7b01f7fbfbc"
+    },
+    {
+      "name": "Fuji Sensia 100",
+      "cat": 3,
+      "record": 119,
+      "desc": [
+        "明快中调，自然色彩",
+        "Lively midtones, natural color"
+      ],
+      "oldSlot": -1,
+      "newSlot": 32,
+      "sourceName": "Fuji Sensia 100",
+      "recordSha256": "5b3903274504191ffa9eb8c89992274d0dffa2ea606db2518c0baca2184ad177"
+    },
+    {
+      "name": "Fuji Provia 400X",
+      "cat": 3,
+      "record": 118,
+      "desc": [
+        "高饱和，深色影调",
+        "Saturated colors, deeper tone"
+      ],
+      "oldSlot": -1,
+      "newSlot": 33,
+      "sourceName": "Fuji Provia 400X",
+      "recordSha256": "6b2c601066ae9773ed69b8184c63ea476b2a3156316f80ab24cc226f115316a3"
+    },
+    {
+      "name": "Acros 100",
+      "cat": 4,
+      "record": 271,
+      "desc": [
+        "细密色阶，平衡影调",
+        "Smooth gradation, balanced tone"
+      ],
+      "oldSlot": 38,
+      "newSlot": 34,
+      "sourceName": "X-T3 Acros",
+      "recordSha256": "2ae63cd97b4976a29117f99435de2374d680f086da859b549b88e46c5ff8bbeb"
+    },
+    {
+      "name": "Kodak Tri-X 400",
+      "cat": 4,
+      "record": 303,
+      "desc": [
+        "复古黑白，明暗分明",
+        "Classic monochrome, defined tones"
+      ],
+      "oldSlot": 39,
+      "newSlot": 35,
+      "sourceName": "Kodak Tri-X 400 B",
+      "recordSha256": "2d7bab5bfaf72200a988e4349ac7f0e3401dafd7c3e384cc69feb0481cb4ad6c"
+    },
+    {
+      "name": "Ilford HP5 Plus",
+      "cat": 4,
+      "record": 294,
+      "desc": [
+        "柔和中调，深色暗部",
+        "Soft midtones, deep shadows"
+      ],
+      "oldSlot": 40,
+      "newSlot": 36,
+      "sourceName": "Ilford HP5 Plus 400",
+      "recordSha256": "10d6dc8f44b0bf12b24cd6cab31bb78672b66dbc4db212030709797541a5401b"
+    },
+    {
+      "name": "Kodak T-Max 400",
+      "cat": 4,
+      "record": 302,
+      "desc": [
+        "黑白细节，红色转暗",
+        "Defined monochrome, darker reds"
+      ],
+      "oldSlot": 41,
+      "newSlot": 37,
+      "sourceName": "Kodak T-Max 400",
+      "recordSha256": "44c5f29f34764437a529e06df66d8be02f06d37d20223f430a28806267e2961e"
+    },
+    {
+      "name": "Ilford Delta 100",
+      "cat": 4,
+      "record": 290,
+      "desc": [
+        "柔和暗部，精细色阶",
+        "Soft shadows, fine gradation"
+      ],
+      "oldSlot": 42,
+      "newSlot": 38,
+      "sourceName": "Ilford Delta 100",
+      "recordSha256": "cd505b0a803e184bbda9905315e5623255d2dd14c9b0cf70a4102138e6779267"
+    },
+    {
+      "name": "Fuji Neopan 1600",
+      "cat": 4,
+      "record": 288,
+      "desc": [
+        "深黑暗部，强反差",
+        "Deep blacks, strong contrast"
+      ],
+      "oldSlot": 43,
+      "newSlot": 39,
+      "sourceName": "Fuji Neopan 1600 B",
+      "recordSha256": "835873428537fb48b5cfa71877bf4d0e4c5fc714b8999d4bc44e533580c09b76"
+    },
+    {
+      "name": "Kodak T-Max 3200",
+      "cat": 4,
+      "record": 57,
+      "desc": [
+        "哑光暗部，低光风格",
+        "Lifted blacks, low-light look"
+      ],
+      "oldSlot": -1,
+      "newSlot": 40,
+      "sourceName": "Kodak T-Max 3200",
+      "recordSha256": "8618494700f7d3b2be13f7f4ea539d384668d41b14d2771ea3f7d30b843f15d5"
+    },
+    {
+      "name": "Kodak HIE Infrared",
+      "cat": 4,
+      "record": 299,
+      "desc": [
+        "绿色高光，黑白风景",
+        "Brightened greens, infrared-style B&W"
+      ],
+      "oldSlot": -1,
+      "newSlot": 41,
+      "sourceName": "Kodak HIE Infrared",
+      "recordSha256": "0c2ef2be16b59ad9582d751ba22b3cabe8d4b494b3a1648ed8c55c466b01cd19"
+    },
+    {
+      "name": "Fuji FP-100C",
+      "cat": 5,
+      "record": 149,
+      "desc": [
+        "自然肤色，柔和印片",
+        "Natural skin tones, soft print tones"
+      ],
+      "oldSlot": 44,
+      "newSlot": 42,
+      "sourceName": "Fuji FP-100C I",
+      "recordSha256": "a1decac7322b87679002ebb05725469f7b168e4f0aec7af138c87591265b15a3"
+    },
+    {
+      "name": "Fuji FP-3000B",
+      "cat": 5,
+      "record": 169,
+      "desc": [
+        "黑白印片，明快中调",
+        "Monochrome print, bright midtones"
+      ],
+      "oldSlot": 45,
+      "newSlot": 43,
+      "sourceName": "Fuji FP-3000B",
+      "recordSha256": "2343dce776bff685c60cfa180c5e7fe7115f8a7e7ba79dfd9f92f4fe75665d93"
+    },
+    {
+      "name": "Polaroid 669",
+      "cat": 5,
+      "record": 192,
+      "desc": [
+        "冷调色彩，哑光暗部",
+        "Cool colors, lifted blacks"
+      ],
+      "oldSlot": 46,
+      "newSlot": 44,
+      "sourceName": "Polaroid 669 I",
+      "recordSha256": "b9c3d4b37b93f0e1f1d6bc9eee6dffc2996a8fd34124c00c019912471be61cc4"
+    },
+    {
+      "name": "Polaroid 690",
+      "cat": 5,
+      "record": 202,
+      "desc": [
+        "浓艳色彩，暖调肤色",
+        "Vivid colors, warm skin tones"
+      ],
+      "oldSlot": 47,
+      "newSlot": 45,
+      "sourceName": "Polaroid 690 I",
+      "recordSha256": "eabe463a1c14f91eb852d1473400c67d99fa2a243931df85cc365a31c7ad8ff5"
+    },
+    {
+      "name": "Polaroid PX-680",
+      "cat": 5,
+      "record": 229,
+      "desc": [
+        "金色暖调，柔和影调",
+        "Golden warmth, soft tone"
+      ],
+      "oldSlot": 48,
+      "newSlot": 46,
+      "sourceName": "Polaroid PX-680",
+      "recordSha256": "73588b02de300c214b87032f12d113ed76068f236ec286c8c7a8644ab1920dd5"
+    },
+    {
+      "name": "Polaroid PX-70",
+      "cat": 5,
+      "record": 245,
+      "desc": [
+        "浓黄暖调，深色中调",
+        "Strong yellow warmth, deep midtones"
+      ],
+      "oldSlot": 49,
+      "newSlot": 47,
+      "sourceName": "Polaroid PX-70",
+      "recordSha256": "3ede6fa1250e0fad0b182e7aa0378e29fd1e805a25f478a7f4ea768a5d819f37"
+    },
+    {
+      "name": "Day for Night",
+      "cat": 6,
+      "record": 8,
+      "desc": [
+        "冷色暗部，夜景风格",
+        "Cool shadows, night look"
+      ],
+      "oldSlot": 54,
+      "newSlot": 48,
+      "sourceName": "Day for night",
+      "recordSha256": "ef1f6d1cb545ed2edf8cbc46a5df87538d16c46fed2679d5325731110edfeddb"
+    },
+    {
+      "name": "V-Log to 709",
+      "cat": 6,
+      "record": 14,
+      "desc": [
+        "V-Log 转 Rec.709",
+        "V-Log to Rec.709"
+      ],
+      "oldSlot": 55,
+      "newSlot": 49,
+      "sourceName": "V-Log to 709",
+      "recordSha256": "2a6f7d782e379e5598e96d74506a4e91affb3496f5b1a65385d277b0568816a8"
+    }
+  ],
+  "oldToNew": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    -1,
+    5,
+    6,
+    7,
+    -1,
+    8,
+    9,
+    10,
+    11,
+    -1,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    23,
+    -1,
+    24,
+    -1,
+    25,
+    26,
+    27,
+    28,
+    29,
+    -1,
+    30,
+    31,
+    -1,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    -1,
+    -1,
+    -1,
+    -1,
+    48,
+    49
+  ]
+}
