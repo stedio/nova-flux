@@ -8,7 +8,39 @@ NOVA FLUX builds on NOVA GX9 and focuses on in-camera computational photography,
 
 **Loader compatibility:** Compatible with the luxix and xwx memory injection methods; not compatible with QFPR's memory injection method.
 
-## Highlights
+## v.1.1 preview
+
+The current release is [v1.0.0](https://github.com/stedio/nova-flux/releases/tag/v1.0.0). These screenshots come from the v.1.1 C menu simulator with a sample live view and exposure settings.
+
+### Video bitrate
+
+Under **Capture → Video**, set independent bitrates for 4K and FHD. Both settings are experimental. Actual bitrates vary by scene.
+
+| 4K · 100 / 125 Mbps | FHD · 28 / 50 Mbps |
+| --- | --- |
+| ![4K set to 125 Mbps](images/v11-en-4K.png) | ![FHD set to 50 Mbps](images/v11-en-FHD.png) |
+
+### Native grain and watermarks
+
+Select **Edit Film → Texture → Grain Engine → Native**. When the watermark is the only additional effect, the camera applies it after native grain, avoiding a second grain pass. Burst shooting prioritizes native grain and may skip watermarks.
+
+![Native grain selected in Edit Film](images/v11-en-native-grain.png)
+
+**Single-shot fix** — NOVA FLUX checks the camera’s drive state alongside individual shutter presses. Holding the shutter briefly after a single shot no longer suppresses JPEG effects. Rapid single shots may still miss watermarks.
+
+### Six watermark styles
+
+Adjust text size, content, text color and logo color where supported. Center Overlay and Center Frame offer LUMIX or Panasonic logos, including Panasonic blue. Film Date retains its orange glow. The preview follows the camera’s aspect ratio. Framed styles crop part of the image.
+
+| Film Date | Corner Mark |
+| --- | --- |
+| ![Orange date stamp](images/v11-en-retro-date.png) | ![Lower-right corner mark](images/v11-en-corner.png) |
+| **Center Overlay · LUMIX** | **Center Frame · Panasonic** |
+| ![White LUMIX logo](images/v11-en-center-overlay.png) | ![Panasonic blue logo](images/v11-en-center-white.png) |
+| **Slim White** | **Dark Frame** |
+| ![Slim White text colors](images/v11-en-white-frame.png) | ![Dark Frame text colors](images/v11-en-black-frame.png) |
+
+## v1.0.0 highlights
 
 ### Multi-frame photography
 - **Noise Reduction (NR):** multi-frame noise reduction for P/A/S/M (JPEG, electronic shutter).
@@ -46,7 +78,7 @@ Digital ND is intended for A mode, 4:3 L JPEG, electronic shutter. Moving subjec
 - Fixed missing or clipped seconds in the recording timer; recording duration is displayed as MM:SS or H:MM:SS.
 - Mechanical-shutter UI disables incompatible multi-frame options. Removed experimental Valley Shutter and unnecessary diagnostics.
 
-## Known issue
+## v1.0.0 known issue
 
 - **Intermittent missing JPEG effects:** After changing an xwx post-processing setting (e.g. JPEG vignette), the first photo may occasionally be saved without the configured effects. Still under investigation.
 
